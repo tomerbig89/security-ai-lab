@@ -11,6 +11,10 @@
 | `cd FOLDER` / `cd ..` | Move into a folder / back up one level | `cd inhere` |
 | `ls -a` | List ALL files, including hidden ones (names starting with `.`) | `ls -a` |
 | `man COMMAND` | Read a command's manual (`/word` to search, `q` to quit) | `man ls` |
+| `file NAME` | Tell what type a file is (text vs binary "data"); can guess wrong | `file ./*` |
+| `*` | Wildcard: all files in the folder | `file ./*` |
+| `ls -l` / `ls -lh` | Long list with sizes (bytes / human-readable) | `ls -lh` |
+| `cat A B C` | Print several files back to back (no separator between them) | `cat ./-file02 ./-file07` |
 | `Ctrl+C` | Stop a command that's stuck or running | after `cat -` hung |
 
 ## Concepts
@@ -25,6 +29,7 @@
 - Level 1 → 2: done
 - Level 2 → 3: done
 - Level 3 → 4: done
+- Level 4 → 5: done
 
 ## Terminal shortcuts (Mac)
 - `↑` : bring back the previous command
