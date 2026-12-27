@@ -15,6 +15,9 @@
 | `*` | Wildcard: all files in the folder | `file ./*` |
 | `ls -l` / `ls -lh` | Long list with sizes (bytes / human-readable) | `ls -lh` |
 | `cat A B C` | Print several files back to back (no separator between them) | `cat ./-file02 ./-file07` |
+| `find . -type f -size 1033c` | Search here and in all subfolders for files of exactly 1033 bytes (`c` = bytes) | level 5 |
+| `find / -user X -group Y 2>/dev/null` | Search the whole computer by owner/group; `2>/dev/null` hides the "Permission denied" errors | level 6 |
+| `cat path/to/file` | Open a file in another folder without `cd`-ing into it | `cat ./maybehere07/.file2` |
 | `Ctrl+C` | Stop a command that's stuck or running | after `cat -` hung |
 
 ## Concepts
@@ -30,6 +33,8 @@
 - Level 2 → 3: done
 - Level 3 → 4: done
 - Level 4 → 5: done
+- Level 5 → 6: done
+- Level 6 → 7: done (Bandit target reached)
 
 ## Terminal shortcuts (Mac)
 - `↑` : bring back the previous command
